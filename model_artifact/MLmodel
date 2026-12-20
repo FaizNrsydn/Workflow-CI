@@ -15,8 +15,8 @@ flavors:
     sklearn_version: 1.6.0
 mlflow_version: 2.19.0
 model_size_bytes: 6875691
-model_uuid: 23c96a8441654009ade4c690c579b977
-run_id: ab8204c878f14cafb0b722490023c71d
+model_uuid: 9d59c5e83fde4e4ea0f39682c98373bc
+run_id: aa04b07e2bf54dc5a7c899472c57d190
 saved_input_example_info:
   artifact_path: input_example.json
   pandas_orient: split
@@ -37,4 +37,4 @@ signature:
     true}, {"type": "double", "name": "smoking_status_smokes", "required": true}]'
   outputs: '[{"type": "long", "required": true}]'
   params: null
-utc_time_created: '2026-12-20 14:47:08.506807'
+utc_time_created: '2026-12-20 17:41:39.286365'
