@@ -1,0 +1,40 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.7
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.0
+mlflow_version: 2.19.0
+model_size_bytes: 6875691
+model_uuid: 57992fb952f546fdba55ed831bc0ba0f
+run_id: ecd84ded9bfc474299889a1f11ae0851
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "age", "required": true}, {"type": "double",
+    "name": "hypertension", "required": true}, {"type": "double", "name": "heart_disease",
+    "required": true}, {"type": "double", "name": "avg_glucose_level", "required":
+    true}, {"type": "double", "name": "bmi", "required": true}, {"type": "double",
+    "name": "gender_Male", "required": true}, {"type": "double", "name": "ever_married_Yes",
+    "required": true}, {"type": "double", "name": "work_type_Never_worked", "required":
+    true}, {"type": "double", "name": "work_type_Private", "required": true}, {"type":
+    "double", "name": "work_type_Self_employed", "required": true}, {"type": "double",
+    "name": "work_type_children", "required": true}, {"type": "double", "name": "Residence_type_Urban",
+    "required": true}, {"type": "double", "name": "smoking_status_formerly_smoked",
+    "required": true}, {"type": "double", "name": "smoking_status_never_smoked", "required":
+    true}, {"type": "double", "name": "smoking_status_smokes", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+utc_time_created: '2026-12-20 14:29:04.786118'
