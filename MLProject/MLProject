@@ -1,0 +1,11 @@
+name: Stroke_Prediction_CI
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      n_estimators: {type: int, default: 200}
+      min_samples_split: {type: int, default: 5}
+      min_samples_leaf: {type: int, default: 2}
+    command: "python modelling.py --n_estimators {n_estimators} --min_samples_split {min_samples_split} --min_samples_leaf {min_samples_leaf}"
